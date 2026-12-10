@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Cube</title>
+  <rect width="64" height="64" rx="14" fill="#4b5563"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 12 L50 22 V42 L32 52 L14 42 V22 Z"/>
+    <path d="M14 22 L32 32 L50 22"/>
+    <line x1="32" y1="32" x2="32" y2="52"/>
+  </g>
+</svg>
