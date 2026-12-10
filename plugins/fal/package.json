@@ -1,0 +1,28 @@
+{
+  "name": "@nexus-studio/fal",
+  "version": "0.5.1",
+  "private": true,
+  "description": "fal.ai's image, video, audio and 3D models, with your own API key.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "fal",
+    "media"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "homepage": "https://github.com/Harmain11/nexus-plugin-distribution#readme",
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

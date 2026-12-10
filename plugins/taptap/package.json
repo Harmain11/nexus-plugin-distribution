@@ -1,0 +1,29 @@
+{
+  "name": "@nexus-studio/taptap",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Manage H5 builds, store drafts and package bindings on TapTap with the official CLI, using your existing game engine.",
+  "keywords": [
+    "nexus-studio-plugin"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "native",
+    "panel",
+    "schemas",
+    "skills",
+    "docs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

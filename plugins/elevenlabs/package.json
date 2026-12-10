@@ -1,0 +1,27 @@
+{
+  "name": "@nexus-studio/elevenlabs",
+  "version": "0.3.1",
+  "private": true,
+  "description": "ElevenLabs speech, sound effects, music and transcription for Nexus Studio.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "elevenlabs",
+    "audio"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

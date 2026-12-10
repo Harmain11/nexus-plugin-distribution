@@ -1,0 +1,29 @@
+{
+  "name": "@nexus-studio/taptap-maker",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Make TapTap Maker games (UrhoX/Lua) with the official Maker CLI: create or connect a Maker project, preview it in Maker Runtime, and submit builds. Needs a Maker account and Python 3.8 or later.",
+  "keywords": [
+    "nexus-studio-plugin"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "native",
+    "panel",
+    "schemas",
+    "scripts",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

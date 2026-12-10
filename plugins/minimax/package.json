@@ -1,0 +1,27 @@
+{
+  "name": "@nexus-studio/minimax",
+  "version": "0.3.1",
+  "private": true,
+  "description": "MiniMax video and speech generation for Nexus Studio.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "minimax",
+    "video"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@nexus-studio/antigravity-cli",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Google's Antigravity CLI as a coding agent, with your own Google account.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "acp",
+    "agent",
+    "antigravity",
+    "google",
+    "gemini"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "homepage": "https://github.com/Harmain11/nexus-plugin-distribution#readme",
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

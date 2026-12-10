@@ -1,0 +1,29 @@
+{
+  "name": "@nexus-studio/game-tests",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Saved tests that play your web game in real windows, multiplayer included, and check its rules, flows and screens after every change.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "testing"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "dist",
+    "locales",
+    "panel",
+    "schemas",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

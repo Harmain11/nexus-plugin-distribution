@@ -1,0 +1,27 @@
+{
+  "name": "@nexus-studio/fish-audio",
+  "version": "0.3.1",
+  "private": true,
+  "description": "Fish Audio speech generation and voice selection for Nexus Studio.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "fish-audio",
+    "audio"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

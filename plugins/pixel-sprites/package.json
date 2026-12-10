@@ -1,0 +1,30 @@
+{
+  "name": "@nexus-studio/pixel-sprites",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Search 1.4 million AI-generated 16×16 pixel art sprites from the Library.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "library",
+    "pixel-art",
+    "sprites",
+    "16x16"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "native",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@nexus-studio/codebuddy-code",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Tencent's CodeBuddy Code as a coding agent, with your own account.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "acp",
+    "agent",
+    "codebuddy",
+    "tencent"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "homepage": "https://github.com/Harmain11/nexus-plugin-distribution#readme",
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

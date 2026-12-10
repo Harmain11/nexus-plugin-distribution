@@ -1,0 +1,30 @@
+{
+  "name": "@nexus-studio/level-editor",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Edit levels as Tiled JSON maps in a panel: tiles, layers, collisions and spawn points.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "tiled",
+    "tilemap",
+    "level-editor"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "panel",
+    "skills",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@nexus-studio/gpt-sovits",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Use a reference voice on your existing local GPT-SoVITS server.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "gpt-sovits",
+    "speech"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

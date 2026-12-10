@@ -1,0 +1,25 @@
+{
+  "name": "@nexus-studio/tiled",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Build tile maps, collisions, and gameplay object layers.",
+  "keywords": [
+    "nexus-studio-plugin"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

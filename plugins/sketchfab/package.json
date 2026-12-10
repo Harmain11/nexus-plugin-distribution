@@ -1,0 +1,31 @@
+{
+  "name": "@nexus-studio/sketchfab",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Search Sketchfab from the Library: downloadable 3D models under CC0, CC BY and CC BY-SA.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "library",
+    "sketchfab",
+    "3d-models",
+    "glb",
+    "creative-commons"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "native",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

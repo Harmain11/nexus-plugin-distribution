@@ -1,0 +1,31 @@
+{
+  "name": "@nexus-studio/seedance",
+  "version": "0.3.1",
+  "private": true,
+  "description": "Seedream images, Seedance videos and Seed Audio speech through Volcengine Ark and BytePlus ModelArk.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "seedream",
+    "seedance",
+    "image",
+    "video",
+    "audio",
+    "speech"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

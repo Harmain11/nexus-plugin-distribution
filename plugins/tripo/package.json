@@ -1,0 +1,28 @@
+{
+  "name": "@nexus-studio/tripo",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Tripo 3D generation, texturing, remeshing and animation for Nexus Studio.",
+  "keywords": [
+    "nexus-studio-plugin",
+    "model-provider",
+    "tripo",
+    "3d",
+    "animation"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harmain11/nexus-plugin-distribution.git"
+  },
+  "files": [
+    ".nexus-studio-plugin",
+    "MODIFICATIONS.md",
+    "assets",
+    "locales",
+    "media"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
